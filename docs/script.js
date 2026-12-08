@@ -689,7 +689,7 @@ async function runSimulation() {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:8000/simulate/circuit",
+            "https://quantova-iho8.onrender.com/simulate/circuit",
             {
                 method: "POST",
                 headers: {
