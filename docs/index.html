@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUANTOVA | Advanced Quantum Computing Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a href="#" class="brand">
+            <span class="brand-icon">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <ellipse cx="50" cy="50" rx="42" ry="16"
+                        transform="rotate(0 50 50)"/>
+                    <ellipse cx="50" cy="50" rx="42" ry="16"
+                        transform="rotate(60 50 50)"/>
+                    <ellipse cx="50" cy="50" rx="42" ry="16"
+                        transform="rotate(120 50 50)"/>
+                    <circle cx="50" cy="50" r="7"/>
+                </svg>
+            </span>
+            <span>QUANTOVA</span>
+        </a>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#experiments">Experiments</a>
+            <a href="#simulator">Simulator</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero hero-main">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                SIMULATE <span>•</span> EXPLORE <span>•</span> DISCOVER
+            </div>
+
+            <h1>QUANTOVA</h1>
+
+            <h2>Advanced Quantum Computing Simulation Platform</h2>
+
+            <p>
+                Explore the fascinating world of quantum mechanics.
+                Build quantum circuits, understand superposition,
+                experience entanglement and visualize quantum
+                measurements through our interactive simulation platform.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="launch-btn" type="button"
+                    onclick="document.getElementById('simulator').scrollIntoView({behavior:'smooth'})">
+                    ▶ Start Experiment
+                </button>
+
+                <a href="#about" class="secondary-btn">
+                    ⓘ Learn More
+                </a>
+            </div>
+
+        </div>
+
+        <!-- QUANTUM VISUALS -->
+        <div class="hero-visual">
+
+            <div class="atom-visual">
+                <div class="atom-orbit orbit-one"></div>
+                <div class="atom-orbit orbit-two"></div>
+                <div class="atom-orbit orbit-three"></div>
+                <div class="atom-core"></div>
+                <span class="atom-electron electron-one"></span>
+                <span class="atom-electron electron-two"></span>
+                <span class="atom-electron electron-three"></span>
+            </div>
+
+            <div class="hero-bloch">
+                <div class="bloch-glow"></div>
+                <div class="bloch-circle">
+                    <div class="bloch-equator"></div>
+                    <div class="bloch-meridian"></div>
+                    <div class="bloch-axis"></div>
+                    <span class="bloch-center"></span>
+                </div>
+                <span class="bloch-zero">|0⟩</span>
+                <span class="bloch-one">|1⟩</span>
+                <span class="bloch-x">X</span>
+                <span class="bloch-y">Y</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="content-section">
+
+        <div class="section-heading">
+            <div class="tag">DISCOVER THE QUANTUM WORLD</div>
+            <h2>Explore Quantum Computing</h2>
+            <p>
+                Learn how qubits, quantum gates and quantum states
+                work through classical numerical simulation.
+            </p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="circuit-box about-card">
+                <div class="experiment-icon">⚛</div>
+                <h3>Quantum States</h3>
+                <p>
+                    Understand how quantum bits represent information
+                    using superposition and probability.
+                </p>
+            </div>
+
+            <div class="circuit-box about-card">
+                <div class="experiment-icon">◈</div>
+                <h3>Quantum Gates</h3>
+                <p>
+                    Explore quantum operations and see how they
+                    transform qubit states.
+                </p>
+            </div>
+
+            <div class="circuit-box about-card">
+                <div class="experiment-icon">◎</div>
+                <h3>Simulation</h3>
+                <p>
+                    Build circuits and observe their measurement
+                    results using a software-based simulator.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIMENT LIBRARY -->
+    <section id="experiments" class="content-section experiments-section">
+
+        <div class="section-heading">
+            <div class="tag">INTERACTIVE LEARNING</div>
+            <h2>Quantum Experiment Library</h2>
+            <p>
+                Try fundamental quantum experiments and discover
+                how quantum states behave.
+            </p>
+        </div>
+
+        <div class="experiment-grid">
+
+            <div class="circuit-box experiment-card">
+                <div class="experiment-art wave-art">〰</div>
+                <h3>01. Quantum Superposition</h3>
+                <p>
+                    Discover how a Hadamard gate places a qubit
+                    into a superposition of quantum states.
+                </p>
+                <p class="experiment-note">
+                    Gates: H
+                    <br>
+                    Expected result: 50% |0⟩ and 50% |1⟩
+                </p>
+                <button class="launch-btn" type="button"
+                    onclick="loadExperiment('superposition')">
+                    Load Experiment →
+                </button>
+            </div>
+
+            <div class="circuit-box experiment-card">
+                <div class="experiment-art entangle-art">◉ ∿ ◉</div>
+                <h3>02. Quantum Entanglement</h3>
+                <p>
+                    Explore a Bell state and understand how
+                    two qubits can become strongly correlated.
+                </p>
+                <p class="experiment-note">
+                    Gates: H + CNOT
+                    <br>
+                    Expected result: 50% |00⟩ and 50% |11⟩
+                </p>
+                <button class="launch-btn" type="button"
+                    onclick="loadExperiment('entanglement')">
+                    Load Experiment →
+                </button>
+            </div>
+
+            <div class="circuit-box experiment-card">
+                <div class="experiment-art interference-art">✦ 〰 ✦</div>
+                <h3>03. Quantum Interference</h3>
+                <p>
+                    Observe how quantum amplitudes combine
+                    and how phase operations change interference.
+                </p>
+                <p class="experiment-note">
+                    Gates: H + Z + H
+                    <br>
+                    Expected result: 100% |1⟩
+                </p>
+                <button class="launch-btn" type="button"
+                    onclick="loadExperiment('interference')">
+                    Load Experiment →
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SIMULATOR SECTION -->
+    <section id="simulator" class="content-section simulator-section">
+
+        <div class="section-heading">
+            <div class="tag">BUILD YOUR OWN CIRCUIT</div>
+            <h2>Quantum Circuit Simulator</h2>
+            <p>
+                Design a quantum circuit, apply gates and
+                observe the simulation results.
+            </p>
+        </div>
+
+        <div class="simulator-panel">
+
+            <label for="qubits">Number of Qubits</label>
+            <select id="qubits">
+                <option value="1">1 Qubit</option>
+                <option value="2" selected>2 Qubits</option>
+            </select>
+
+            <label for="gate">Select Quantum Gate</label>
+            <select id="gate">
+                <option value="H">Hadamard (H)</option>
+                <option value="X">Pauli-X (X)</option>
+                <option value="Y">Pauli-Y (Y)</option>
+                <option value="Z">Pauli-Z (Z)</option>
+                <option value="S">Phase (S)</option>
+                <option value="T">T Gate</option>
+                <option value="CNOT">Controlled-NOT (CNOT)</option>
+            </select>
+
+            <label for="target">Target Qubit</label>
+            <select id="target">
+                <option value="0">Qubit 0</option>
+                <option value="1">Qubit 1</option>
+            </select>
+
+            <div id="control-container" style="display:none;">
+                <label for="control">Control Qubit</label>
+                <select id="control">
+                    <option value="0">Qubit 0</option>
+                    <option value="1">Qubit 1</option>
+                </select>
+            </div>
+
+            <button class="launch-btn" type="button" onclick="addGate()">
+                + Add Gate
+            </button>
+
+            <div class="circuit-box">
+                <h3>Your Quantum Circuit</h3>
+
+                <div id="circuit-list">
+                    <p>Your added gates will appear here.</p>
+                </div>
+
+                <button class="clear-btn" type="button" onclick="clearCircuit()">
+                    Clear Circuit
+                </button>
+            </div>
+
+            <!-- VISUAL CIRCUIT -->
+            <div class="circuit-box">
+                <h3>Visual Quantum Circuit</h3>
+                <p>See how your quantum gates connect to each qubit.</p>
+
+                <div id="visual-circuit" class="visual-circuit">
+                    <p>Your visual circuit will appear here after adding gates.</p>
+                </div>
+            </div>
+
+            <!-- BLOCH SPHERE -->
+            <div class="circuit-box">
+                <h3>Quantum Bloch Sphere</h3>
+                <p>
+                    Visualize how quantum gates change the state
+                    of your qubit.
+                </p>
+
+                <div id="bloch-container" class="bloch-container">
+
+                    <div id="bloch-sphere">
+                        <p>Your Bloch Sphere visualization will appear here.</p>
+                    </div>
+
+                    <div class="bloch-information">
+                        <p id="bloch-state">Current State: |0⟩</p>
+                        <p id="bloch-explanation">
+                            Add a quantum gate to see how the
+                            qubit state changes.
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="experiment-note">
+                    The Bloch Sphere represents the state of an
+                    individual qubit. For entangled states, an
+                    individual qubit may have a mixed state.
+                </p>
+            </div>
+
+            <label for="shots">Measurement Shots</label>
+            <input type="number" id="shots" value="1000" min="1" max="10000">
+
+            <button class="launch-btn run-btn" type="button" onclick="runSimulation()">
+                Run Simulation →
+            </button>
+
+            <div id="results" class="results-panel">
+                <h3>Your Simulation Results</h3>
+                <p>Your results will appear here after running an experiment.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-brand">⚛ QUANTOVA</div>
+        <p>BEYOND CLASSICAL COMPUTING</p>
+        <p>Advanced Engineering Physics Project</p>
+        <p>Narsimha Reddy Engineering College</p>
+        <p class="footer-copy">© 2026 QUANTOVA | Powered by Quantum Innovation</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
